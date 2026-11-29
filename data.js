@@ -1388,6 +1388,57 @@ const authorData = {
                 {
                     "i18n": {
                         "bg": {
+                            "cover": "images/bg/cover-BG.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_49icaVFay889NFNbjtKu3",
+                            "direct_sale_active": true,
+                            "excerpt": "books/bg/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0",
+                            "published": "2026",
+                            "synopsis": "synopsis/bg/the-name-before-the-legend.txt",
+                            "title": "Името преди легендата"
+                        },
+                        "de": {
+                            "cover": "images/de/DER_NAME_VOR_DER_LEGENDE-DE.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_1upY4w2ysmnYEFPEpVag2T",
+                            "direct_sale_active": true,
+                            "excerpt": "books/de/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0.00",
+                            "published": "2026",
+                            "synopsis": "synopsis/de/the-name-before-the-legend.txt",
+                            "title": "Der Name vor der Legende"
+                        },
+                        "en": {
+                            "cover": "images/en/THE_NAME_BEFORE_THE_LEGEND-EN.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_84XKlpCaPs9dpkCHb3jhS",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0",
+                            "published": "16.11.2026",
+                            "synopsis": "synopsis/en/the-name-before-the-legend.txt",
+                            "title": "The Name Before the Legend"
+                        },
+                        "nl": {
+                            "cover": "images/nl/DE_NAAM_VOOR_DE_LEGENDE-NL.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6hRwoTlyFkxMoi5OKIoQfF",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0.00",
+                            "published": "25.11.2026",
+                            "synopsis": "synopsis/nl/the-name-before-the-legend.txt",
+                            "title": "De naam vóór de legende"
+                        }
+                    },
+                    "id": "the-name-before-the-legend",
+                    "kind": "prequel",
+                    "links": []
+                },
+                {
+                    "i18n": {
+                        "bg": {
                             "cover": "images/bg/The-Key-of-Ascension-BG.webp",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_4pqBe4MkC0eeTQfdTQRTcl",
                             "direct_sale_active": true,
@@ -1419,6 +1470,16 @@ const authorData = {
                             "published": "16.11.2026",
                             "synopsis": "synopsis/en/klyuchat-na-vazhoda.txt",
                             "title": "The Key of Ascension"
+                        },
+                        "nl": {
+                            "cover": "images/nl/De_Sleutel_van_Ascensie-NL.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3eUYk0gsMHyXZG5mA0gLxH",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/klyuchat-na-vazhoda.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "2.90",
+                            "synopsis": "synopsis/nl/klyuchat-na-vazhoda.txt",
+                            "title": "De Sleutel van Ascensie"
                         }
                     },
                     "id": "klyuchat-na-vazhoda",
@@ -1447,6 +1508,16 @@ const authorData = {
                             "lang": "DE",
                             "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/4AW8yo"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3kKqRN"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.nl/dp/B0FG1HPQYB"
                         }
                     ],
                     "position": 1
@@ -1484,6 +1555,16 @@ const authorData = {
                             "price": "3.49",
                             "synopsis": "synopsis/en/klyuchat-na-izobilieto.txt",
                             "title": "The Key of Abundance"
+                        },
+                        "nl": {
+                            "cover": "images/nl/De_Sleutel_van_Overvloed-NL.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_1Pnb5VuJ7UIuqpGNbEnrZP",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/klyuchat-na-izobilieto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "3.49",
+                            "synopsis": "synopsis/nl/klyuchat-na-izobilieto.txt",
+                            "title": "De Sleutel van Overvloed"
                         }
                     },
                     "id": "klyuchat-na-izobilieto",
@@ -1512,116 +1593,100 @@ const authorData = {
                             "lang": "EN",
                             "platform": "Amazon",
                             "url": "https://www.amazon.com/dp/B0FQMRJNSP"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.nl/dp/B0H1ZSG3MZ"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/47K2Qa"
                         }
                     ],
                     "position": 2
                 },
                 {
+                    "id": "klyuchat-na-zlatoto",
                     "i18n": {
                         "bg": {
-                            "cover": "images/bg/The-Key-of-Gold-bg.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
-                            "direct_sale_active": true,
-                            "excerpt": "books/bg/klyuchat-na-zlatoto.md",
+                            "title": "Ключът на златото",
                             "genre": "Fantasy, Mythic fantasy",
-                            "price": "3.90",
+                            "cover": "images/bg/The-Key-of-Gold-bg.webp",
                             "published": "2026",
-                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
-                            "title": "Ключът на златото"
-                        },
-                        "de": {
-                            "cover": "images/de/Der_Schlussel_des_Goldes-DE.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3hATwuNXACbzpVHxj8Aj1l",
                             "direct_sale_active": true,
-                            "excerpt": "books/de/klyuchat-na-zlatoto.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "price": "3.90",
-                            "published": "22.11.2026",
-                            "synopsis": "synopsis/de/klyuchat-na-zlatoto.txt",
-                            "title": "Der Schlüssel des Goldes"
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
+                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
+                            "excerpt": "books/bg/klyuchat-na-zlatoto.md"
                         },
                         "en": {
-                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
-                            "direct_sale_active": true,
-                            "excerpt": "books/en/klyuchat-na-zlatoto.md",
+                            "title": "The Key of Gold",
                             "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "4.00",
+                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
                             "published": "16.11.2026",
+                            "direct_sale_active": true,
+                            "price": "4.00",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
                             "synopsis": "synopsis/en/klyuchat-na-zlatoto.txt",
-                            "title": "The Key of Gold"
+                            "excerpt": "books/en/klyuchat-na-zlatoto.md"
+                        },
+                        "de": {
+                            "title": "Der Schlüssel des Goldes",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/de/Der_Schlussel_des_Goldes-DE.webp",
+                            "published": "22.11.2026",
+                            "direct_sale_active": true,
+                            "price": "3.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3hATwuNXACbzpVHxj8Aj1l",
+                            "synopsis": "synopsis/de/klyuchat-na-zlatoto.txt",
+                            "excerpt": "books/de/klyuchat-na-zlatoto.md"
+                        },
+                        "nl": {
+                            "title": "De Sleutel van het Goud",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/nl/DE_SLEUTEL_VAN_HET_GOUD-NL.webp",
+                            "direct_sale_active": true,
+                            "price": "4.00",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5wq4Z7oPbXU1WtccIpUFQ3",
+                            "synopsis": "synopsis/nl/klyuchat-na-zlatoto.txt",
+                            "excerpt": "books/nl/klyuchat-na-zlatoto.md"
                         }
                     },
-                    "id": "klyuchat-na-zlatoto",
                     "links": [
                         {
-                            "lang": "BG",
                             "platform": "Draft2Digital",
+                            "lang": "BG",
                             "url": "https://books2read.com/u/38B8qL"
                         },
                         {
-                            "lang": "EN",
                             "platform": "Draft2Digital",
+                            "lang": "EN",
                             "url": "https://books2read.com/u/V7jBW2"
                         },
                         {
-                            "lang": "DE",
                             "platform": "Draft2Digital",
+                            "lang": "DE",
                             "url": "https://books2read.com/u/EWAo5e"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "EN",
+                            "url": "https://www.amazon.com/dp/B0HRVG98WX"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "DE",
+                            "url": "https://www.amazon.de/dp/B0HSKHGW8H"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/LraVZJ"
                         }
                     ],
                     "position": 3
-                },
-                {
-                    "id": "the-name-before-the-legend",
-                    "i18n": {
-                        "bg": {
-                            "title": "Името преди легендата",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/bg/cover-BG.webp",
-                            "published": "2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_49icaVFay889NFNbjtKu3",
-                            "synopsis": "synopsis/bg/the-name-before-the-legend.txt",
-                            "excerpt": "books/bg/the-name-before-the-legend.md"
-                        },
-                        "en": {
-                            "title": "The Name Before the Legend",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/en/THE_NAME_BEFORE_THE_LEGEND-EN.webp",
-                            "published": "16.11.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_84XKlpCaPs9dpkCHb3jhS",
-                            "synopsis": "synopsis/en/the-name-before-the-legend.txt",
-                            "excerpt": "books/en/the-name-before-the-legend.md"
-                        },
-                        "de": {
-                            "title": "Der Name vor der Legende",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/de/DER_NAME_VOR_DER_LEGENDE-DE.webp",
-                            "published": "2026",
-                            "direct_sale_active": true,
-                            "price": "0.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_1upY4w2ysmnYEFPEpVag2T",
-                            "synopsis": "synopsis/de/the-name-before-the-legend.txt",
-                            "excerpt": "books/de/the-name-before-the-legend.md"
-                        },
-                        "nl": {
-                            "title": "De naam vóór de legende",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/nl/DE_NAAM_VOOR_DE_LEGENDE-NL.webp",
-                            "published": "25.11.2026",
-                            "direct_sale_active": true,
-                            "price": "0.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6hRwoTlyFkxMoi5OKIoQfF",
-                            "synopsis": "synopsis/nl/the-name-before-the-legend.txt",
-                            "excerpt": "books/nl/the-name-before-the-legend.md"
-                        }
-                    },
-                    "links": [],
-                    "kind": "prequel"
                 }
             ],
             "i18n": {
