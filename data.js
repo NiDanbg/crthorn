@@ -1388,92 +1388,6 @@ const authorData = {
                 {
                     "i18n": {
                         "bg": {
-                            "cover": "images/bg/The-Key-of-Ascension-BG.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_4pqBe4MkC0eeTQfdTQRTcl",
-                            "direct_sale_active": true,
-                            "excerpt": "books/bg/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "price": "3",
-                            "published": "2025",
-                            "synopsis": "synopsis/bg/klyuchat-na-vazhoda.txt",
-                            "title": "Ключът на възхода"
-                        },
-                        "de": {
-                            "cover": "images/de/DER_SCHLUSSEL_DES_AUFSTIEGS-DE.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_10dWE1nf5Pr54x06EWhwkG",
-                            "direct_sale_active": true,
-                            "excerpt": "books/de/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "published": "21.11.2026",
-                            "synopsis": "synopsis/de/klyuchat-na-vazhoda.txt",
-                            "title": "Der Schlüssel des Aufstiegs"
-                        },
-                        "en": {
-                            "cover": "images/en/The_Key_of_Ascension-EN.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3JxJ1IexriTOIzU3ZB9xfT",
-                            "direct_sale_active": true,
-                            "excerpt": "books/en/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "published": "16.11.2026",
-                            "synopsis": "synopsis/en/klyuchat-na-vazhoda.txt",
-                            "title": "The Key of Ascension"
-                        },
-                        "nl": {
-                            "cover": "images/nl/De_Sleutel_van_Ascensie-NL.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3eUYk0gsMHyXZG5mA0gLxH",
-                            "direct_sale_active": true,
-                            "excerpt": "books/nl/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "synopsis": "synopsis/nl/klyuchat-na-vazhoda.txt",
-                            "title": "De Sleutel van Ascensie"
-                        }
-                    },
-                    "id": "klyuchat-na-vazhoda",
-                    "links": [
-                        {
-                            "lang": "BG",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/brDzR7"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/bzzr1Z"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.de/dp/B0FHBR8DBN"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0FFYNX1Y3"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/4AW8yo"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3kKqRN"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.nl/dp/B0FG1HPQYB"
-                        }
-                    ],
-                    "position": 1
-                },
-                {
-                    "i18n": {
-                        "bg": {
                             "cover": "images/bg/Cover-The-Key-of-Abundance-bg.webp",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_60aUdfIRTxLXLKgIodOzA0",
                             "direct_sale_active": true,
@@ -1698,6 +1612,110 @@ const authorData = {
                     },
                     "links": [],
                     "kind": "prequel"
+                },
+                {
+                    "id": "klyuchat-na-vazhoda",
+                    "i18n": {
+                        "bg": {
+                            "title": "Ключът на възхода",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "cover": "images/bg/The-Key-of-Ascension-BG.webp",
+                            "published": "2025",
+                            "direct_sale_active": true,
+                            "price": "3",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_4pqBe4MkC0eeTQfdTQRTcl",
+                            "synopsis": "synopsis/bg/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/bg/klyuchat-na-vazhoda.md"
+                        },
+                        "en": {
+                            "title": "The Key of Ascension",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/en/The_Key_of_Ascension-EN.webp",
+                            "published": "16.11.2026",
+                            "direct_sale_active": true,
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3JxJ1IexriTOIzU3ZB9xfT",
+                            "synopsis": "synopsis/en/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/en/klyuchat-na-vazhoda.md"
+                        },
+                        "de": {
+                            "title": "Der Schlüssel des Aufstiegs",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/de/DER_SCHLUSSEL_DES_AUFSTIEGS-DE.webp",
+                            "published": "21.11.2026",
+                            "direct_sale_active": true,
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_10dWE1nf5Pr54x06EWhwkG",
+                            "synopsis": "synopsis/de/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/de/klyuchat-na-vazhoda.md"
+                        },
+                        "fr": {
+                            "title": "La Clé de l'Ascension",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/fr/La_Cle_de_lAscension_-FR.webp",
+                            "published": "2026",
+                            "synopsis": "synopsis/fr/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/fr/klyuchat-na-vazhoda.md"
+                        },
+                        "nl": {
+                            "title": "De Sleutel van Ascensie",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/nl/De_Sleutel_van_Ascensie-NL.webp",
+                            "direct_sale_active": true,
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3eUYk0gsMHyXZG5mA0gLxH",
+                            "synopsis": "synopsis/nl/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/nl/klyuchat-na-vazhoda.md"
+                        }
+                    },
+                    "links": [
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "BG",
+                            "url": "https://books2read.com/u/brDzR7"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "EN",
+                            "url": "https://books2read.com/u/bzzr1Z"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "DE",
+                            "url": "https://www.amazon.de/dp/B0FHBR8DBN"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "EN",
+                            "url": "https://www.amazon.com/dp/B0FFYNX1Y3"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "DE",
+                            "url": "https://books2read.com/u/4AW8yo"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/3kKqRN"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "NL",
+                            "url": "https://www.amazon.nl/dp/B0FG1HPQYB"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "FR",
+                            "url": "https://books2read.com/u/31pJW7"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "FR",
+                            "url": "https://www.amazon.fr/dp/B0FHF1FCK5"
+                        }
+                    ],
+                    "position": 1
                 }
             ],
             "i18n": {
