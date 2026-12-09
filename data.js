@@ -1364,110 +1364,6 @@ const authorData = {
                 {
                     "i18n": {
                         "bg": {
-                            "cover": "images/bg/The-Key-of-Ascension-BG.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_4pqBe4MkC0eeTQfdTQRTcl",
-                            "direct_sale_active": true,
-                            "excerpt": "books/bg/klyuchat-na-vazhoda.md",
-                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
-                            "price": "3",
-                            "published": "2025",
-                            "synopsis": "synopsis/bg/klyuchat-na-vazhoda.txt",
-                            "title": "Ключът на възхода"
-                        },
-                        "de": {
-                            "cover": "images/de/DER_SCHLUSSEL_DES_AUFSTIEGS-DE.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_10dWE1nf5Pr54x06EWhwkG",
-                            "direct_sale_active": true,
-                            "excerpt": "books/de/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "published": "21.11.2026",
-                            "synopsis": "synopsis/de/klyuchat-na-vazhoda.txt",
-                            "title": "Der Schlüssel des Aufstiegs"
-                        },
-                        "en": {
-                            "cover": "images/en/The_Key_of_Ascension-EN.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3JxJ1IexriTOIzU3ZB9xfT",
-                            "direct_sale_active": true,
-                            "excerpt": "books/en/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "published": "16.11.2026",
-                            "synopsis": "synopsis/en/klyuchat-na-vazhoda.txt",
-                            "title": "The Key of Ascension"
-                        },
-                        "fr": {
-                            "cover": "images/fr/La_Cle_de_lAscension_-FR.webp",
-                            "excerpt": "books/fr/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "published": "2026",
-                            "synopsis": "synopsis/fr/klyuchat-na-vazhoda.txt",
-                            "title": "La Clé de l'Ascension"
-                        },
-                        "nl": {
-                            "cover": "images/nl/De_Sleutel_van_Ascensie-NL.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3eUYk0gsMHyXZG5mA0gLxH",
-                            "direct_sale_active": true,
-                            "excerpt": "books/nl/klyuchat-na-vazhoda.md",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "price": "2.90",
-                            "synopsis": "synopsis/nl/klyuchat-na-vazhoda.txt",
-                            "title": "De Sleutel van Ascensie"
-                        }
-                    },
-                    "id": "klyuchat-na-vazhoda",
-                    "links": [
-                        {
-                            "lang": "BG",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/brDzR7"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/bzzr1Z"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.de/dp/B0FHBR8DBN"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0FFYNX1Y3"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/4AW8yo"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3kKqRN"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.nl/dp/B0FG1HPQYB"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/31pJW7"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.fr/dp/B0FHF1FCK5"
-                        }
-                    ],
-                    "position": 1
-                },
-                {
-                    "i18n": {
-                        "bg": {
                             "cover": "images/bg/The-Key-of-Gold-bg.webp",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
                             "direct_sale_active": true,
@@ -1658,6 +1554,79 @@ const authorData = {
                 {
                     "i18n": {
                         "bg": {
+                            "cover": "images/bg/cover-BG.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_49icaVFay889NFNbjtKu3",
+                            "direct_sale_active": true,
+                            "excerpt": "books/bg/the-name-before-the-legend.md",
+                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
+                            "price": "0",
+                            "published": "2026",
+                            "synopsis": "synopsis/bg/the-name-before-the-legend.txt",
+                            "title": "Името преди легендата"
+                        },
+                        "de": {
+                            "cover": "images/de/DER_NAME_VOR_DER_LEGENDE-DE.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_1upY4w2ysmnYEFPEpVag2T",
+                            "direct_sale_active": true,
+                            "excerpt": "books/de/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0.00",
+                            "published": "2026",
+                            "synopsis": "synopsis/de/the-name-before-the-legend.txt",
+                            "title": "Der Name vor der Legende"
+                        },
+                        "en": {
+                            "cover": "images/en/THE_NAME_BEFORE_THE_LEGEND-EN.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_84XKlpCaPs9dpkCHb3jhS",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0",
+                            "published": "16.11.2026",
+                            "synopsis": "synopsis/en/the-name-before-the-legend.txt",
+                            "title": "The Name Before the Legend"
+                        },
+                        "fr": {
+                            "cover": "images/fr/LE_NOM_AVANT_LA_LEGENDE_-FR.webp",
+                            "creem_checkout_url": "https://www.creem.io/product/prod_mCnwSYBGoOoKCiTbM5Mgm",
+                            "direct_sale_active": true,
+                            "excerpt": "books/fr/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0",
+                            "published": "2026",
+                            "synopsis": "synopsis/fr/the-name-before-the-legend.txt",
+                            "title": "Le Nom avant la légende"
+                        },
+                        "it": {
+                            "cover": "images/it/Il_Nome_prima_della_Leggenda-it.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_57Wz3F3AxALMACchyt8hjz",
+                            "direct_sale_active": true,
+                            "excerpt": "books/it/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0",
+                            "published": "09.12.2026",
+                            "synopsis": "synopsis/it/the-name-before-the-legend.txt",
+                            "title": "Il Nome prima della Leggenda"
+                        },
+                        "nl": {
+                            "cover": "images/nl/DE_NAAM_VOOR_DE_LEGENDE-NL.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6hRwoTlyFkxMoi5OKIoQfF",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/the-name-before-the-legend.md",
+                            "genre": "Fantasy, Mythic fantasy",
+                            "price": "0.00",
+                            "published": "25.11.2026",
+                            "synopsis": "synopsis/nl/the-name-before-the-legend.txt",
+                            "title": "De naam vóór de legende"
+                        }
+                    },
+                    "id": "the-name-before-the-legend",
+                    "kind": "prequel",
+                    "links": []
+                },
+                {
+                    "i18n": {
+                        "bg": {
                             "cover": "images/bg/The-Key-of-Discord-bg.webp",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_NLT4FyaPlxzmZz9XHlDaW",
                             "direct_sale_active": true,
@@ -1670,81 +1639,136 @@ const authorData = {
                         }
                     },
                     "id": "klyuchat-na-razdora",
-                    "links": [],
+                    "links": [
+                        {
+                            "lang": "BG",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/zpDJj9"
+                        }
+                    ],
                     "position": 5
                 },
                 {
-                    "id": "the-name-before-the-legend",
+                    "id": "klyuchat-na-vazhoda",
                     "i18n": {
                         "bg": {
-                            "title": "Името преди легендата",
+                            "title": "Ключът на възхода",
                             "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
-                            "cover": "images/bg/cover-BG.webp",
-                            "published": "2026",
+                            "cover": "images/bg/The-Key-of-Ascension-BG.webp",
+                            "published": "2025",
                             "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_49icaVFay889NFNbjtKu3",
-                            "synopsis": "synopsis/bg/the-name-before-the-legend.txt",
-                            "excerpt": "books/bg/the-name-before-the-legend.md"
+                            "price": "3",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_4pqBe4MkC0eeTQfdTQRTcl",
+                            "synopsis": "synopsis/bg/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/bg/klyuchat-na-vazhoda.md"
                         },
                         "en": {
-                            "title": "The Name Before the Legend",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/en/THE_NAME_BEFORE_THE_LEGEND-EN.webp",
+                            "title": "The Key of Ascension",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/en/The_Key_of_Ascension-EN.webp",
                             "published": "16.11.2026",
                             "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_84XKlpCaPs9dpkCHb3jhS",
-                            "synopsis": "synopsis/en/the-name-before-the-legend.txt",
-                            "excerpt": "books/en/the-name-before-the-legend.md"
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3JxJ1IexriTOIzU3ZB9xfT",
+                            "synopsis": "synopsis/en/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/en/klyuchat-na-vazhoda.md"
                         },
                         "de": {
-                            "title": "Der Name vor der Legende",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/de/DER_NAME_VOR_DER_LEGENDE-DE.webp",
-                            "published": "2026",
+                            "title": "Der Schlüssel des Aufstiegs",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/de/DER_SCHLUSSEL_DES_AUFSTIEGS-DE.webp",
+                            "published": "21.11.2026",
                             "direct_sale_active": true,
-                            "price": "0.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_1upY4w2ysmnYEFPEpVag2T",
-                            "synopsis": "synopsis/de/the-name-before-the-legend.txt",
-                            "excerpt": "books/de/the-name-before-the-legend.md"
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_10dWE1nf5Pr54x06EWhwkG",
+                            "synopsis": "synopsis/de/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/de/klyuchat-na-vazhoda.md"
                         },
                         "fr": {
-                            "title": "Le Nom avant la légende",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/fr/LE_NOM_AVANT_LA_LEGENDE_-FR.webp",
+                            "title": "La Clé de l'Ascension",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/fr/La_Cle_de_lAscension_-FR.webp",
                             "published": "2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/product/prod_mCnwSYBGoOoKCiTbM5Mgm",
-                            "synopsis": "synopsis/fr/the-name-before-the-legend.txt",
-                            "excerpt": "books/fr/the-name-before-the-legend.md"
+                            "synopsis": "synopsis/fr/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/fr/klyuchat-na-vazhoda.md"
                         },
                         "it": {
-                            "title": "Il Nome prima della Leggenda",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/it/Il_Nome_prima_della_Leggenda-it.webp",
+                            "title": "La Chiave dell'Ascesa",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/it/La_Chiave_dellAscesa-it.webp",
                             "published": "09.12.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_57Wz3F3AxALMACchyt8hjz",
-                            "synopsis": "synopsis/it/the-name-before-the-legend.txt",
-                            "excerpt": "books/it/the-name-before-the-legend.md"
+                            "synopsis": "synopsis/it/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/it/klyuchat-na-vazhoda.md"
                         },
                         "nl": {
-                            "title": "De naam vóór de legende",
-                            "genre": "Fantasy, Mythic fantasy",
-                            "cover": "images/nl/DE_NAAM_VOOR_DE_LEGENDE-NL.webp",
-                            "published": "25.11.2026",
+                            "title": "De Sleutel van Ascensie",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/nl/De_Sleutel_van_Ascensie-NL.webp",
                             "direct_sale_active": true,
-                            "price": "0.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6hRwoTlyFkxMoi5OKIoQfF",
-                            "synopsis": "synopsis/nl/the-name-before-the-legend.txt",
-                            "excerpt": "books/nl/the-name-before-the-legend.md"
+                            "price": "2.90",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3eUYk0gsMHyXZG5mA0gLxH",
+                            "synopsis": "synopsis/nl/klyuchat-na-vazhoda.txt",
+                            "excerpt": "books/nl/klyuchat-na-vazhoda.md"
                         }
                     },
-                    "links": [],
-                    "kind": "prequel"
+                    "links": [
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "BG",
+                            "url": "https://books2read.com/u/brDzR7"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "EN",
+                            "url": "https://books2read.com/u/bzzr1Z"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "DE",
+                            "url": "https://www.amazon.de/dp/B0FHBR8DBN"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "EN",
+                            "url": "https://www.amazon.com/dp/B0FFYNX1Y3"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "DE",
+                            "url": "https://books2read.com/u/4AW8yo"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/3kKqRN"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "NL",
+                            "url": "https://www.amazon.nl/dp/B0FG1HPQYB"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "FR",
+                            "url": "https://books2read.com/u/31pJW7"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "FR",
+                            "url": "https://www.amazon.fr/dp/B0FHF1FCK5"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "IT",
+                            "url": "https://books2read.com/u/3Lz1QJ"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "IT",
+                            "url": "https://www.amazon.it/dp/B0FHD73Q92"
+                        }
+                    ],
+                    "position": 1
                 }
             ],
             "i18n": {
