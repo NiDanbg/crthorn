@@ -1605,6 +1605,110 @@ const authorData = {
                     "position": 1
                 },
                 {
+                    "i18n": {
+                        "bg": {
+                            "cover": "images/bg/The-Key-of-Gold-bg.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
+                            "direct_sale_active": true,
+                            "excerpt": "books/bg/klyuchat-na-zlatoto.md",
+                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
+                            "price": "3.90",
+                            "published": "2026",
+                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
+                            "title": "Ключът на златото"
+                        },
+                        "de": {
+                            "cover": "images/de/Der_Schlussel_des_Goldes-DE.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_3hATwuNXACbzpVHxj8Aj1l",
+                            "direct_sale_active": true,
+                            "excerpt": "books/de/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "3.90",
+                            "published": "22.11.2026",
+                            "synopsis": "synopsis/de/klyuchat-na-zlatoto.txt",
+                            "title": "Der Schlüssel des Goldes"
+                        },
+                        "en": {
+                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "4.00",
+                            "published": "16.11.2026",
+                            "synopsis": "synopsis/en/klyuchat-na-zlatoto.txt",
+                            "title": "The Key of Gold"
+                        },
+                        "fr": {
+                            "cover": "images/fr/LA_CLE_DE_LOR-FR.webp",
+                            "excerpt": "books/fr/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "published": "06.12.2026",
+                            "synopsis": "synopsis/fr/klyuchat-na-zlatoto.txt",
+                            "title": "La Clé de l'Or"
+                        },
+                        "nl": {
+                            "cover": "images/nl/DE_SLEUTEL_VAN_HET_GOUD-NL.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5wq4Z7oPbXU1WtccIpUFQ3",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "4.00",
+                            "synopsis": "synopsis/nl/klyuchat-na-zlatoto.txt",
+                            "title": "De Sleutel van het Goud"
+                        }
+                    },
+                    "id": "klyuchat-na-zlatoto",
+                    "links": [
+                        {
+                            "lang": "BG",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/38B8qL"
+                        },
+                        {
+                            "lang": "EN",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/V7jBW2"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/EWAo5e"
+                        },
+                        {
+                            "lang": "EN",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0HRVG98WX"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.de/dp/B0HSKHGW8H"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/LraVZJ"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.nl/dp/B0HLCNMM2Y"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.fr/dp/B0HV4QYDXH"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/Agk10o"
+                        }
+                    ],
+                    "position": 3
+                },
+                {
                     "id": "klyuchat-na-izobilieto",
                     "i18n": {
                         "bg": {
@@ -1646,6 +1750,14 @@ const authorData = {
                             "published": "06.12.2026",
                             "synopsis": "synopsis/fr/klyuchat-na-izobilieto.txt",
                             "excerpt": "books/fr/klyuchat-na-izobilieto.md"
+                        },
+                        "it": {
+                            "title": "La Chiave della Cornucopia",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "cover": "images/it/La_Chiave_della_Cornucopia-it.webp",
+                            "published": "11.12.2026",
+                            "synopsis": "synopsis/it/klyuchat-na-izobilieto.txt",
+                            "excerpt": "books/it/klyuchat-na-izobilieto.md"
                         },
                         "nl": {
                             "title": "De Sleutel van Overvloed",
@@ -1703,113 +1815,19 @@ const authorData = {
                             "platform": "Amazon",
                             "lang": "FR",
                             "url": "https://www.amazon.fr/dp/B0FQVC1LWK"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "IT",
+                            "url": "https://books2read.com/u/491Bk0"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "IT",
+                            "url": "https://www.amazon.it/dp/B0FQNZL513"
                         }
                     ],
                     "position": 2
-                },
-                {
-                    "id": "klyuchat-na-zlatoto",
-                    "i18n": {
-                        "bg": {
-                            "title": "Ключът на златото",
-                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
-                            "cover": "images/bg/The-Key-of-Gold-bg.webp",
-                            "published": "2026",
-                            "direct_sale_active": true,
-                            "price": "3.90",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
-                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/bg/klyuchat-na-zlatoto.md"
-                        },
-                        "en": {
-                            "title": "The Key of Gold",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
-                            "published": "16.11.2026",
-                            "direct_sale_active": true,
-                            "price": "4.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
-                            "synopsis": "synopsis/en/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/en/klyuchat-na-zlatoto.md"
-                        },
-                        "de": {
-                            "title": "Der Schlüssel des Goldes",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "cover": "images/de/Der_Schlussel_des_Goldes-DE.webp",
-                            "published": "22.11.2026",
-                            "direct_sale_active": true,
-                            "price": "3.90",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_3hATwuNXACbzpVHxj8Aj1l",
-                            "synopsis": "synopsis/de/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/de/klyuchat-na-zlatoto.md"
-                        },
-                        "fr": {
-                            "title": "La Clé de l'Or",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "cover": "images/fr/LA_CLE_DE_LOR-FR.webp",
-                            "published": "06.12.2026",
-                            "synopsis": "synopsis/fr/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/fr/klyuchat-na-zlatoto.md"
-                        },
-                        "nl": {
-                            "title": "De Sleutel van het Goud",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "cover": "images/nl/DE_SLEUTEL_VAN_HET_GOUD-NL.webp",
-                            "direct_sale_active": true,
-                            "price": "4.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_5wq4Z7oPbXU1WtccIpUFQ3",
-                            "synopsis": "synopsis/nl/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/nl/klyuchat-na-zlatoto.md"
-                        }
-                    },
-                    "links": [
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "BG",
-                            "url": "https://books2read.com/u/38B8qL"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "EN",
-                            "url": "https://books2read.com/u/V7jBW2"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "DE",
-                            "url": "https://books2read.com/u/EWAo5e"
-                        },
-                        {
-                            "platform": "Amazon",
-                            "lang": "EN",
-                            "url": "https://www.amazon.com/dp/B0HRVG98WX"
-                        },
-                        {
-                            "platform": "Amazon",
-                            "lang": "DE",
-                            "url": "https://www.amazon.de/dp/B0HSKHGW8H"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "NL",
-                            "url": "https://books2read.com/u/LraVZJ"
-                        },
-                        {
-                            "platform": "Amazon",
-                            "lang": "NL",
-                            "url": "https://www.amazon.nl/dp/B0HLCNMM2Y"
-                        },
-                        {
-                            "platform": "Amazon",
-                            "lang": "FR",
-                            "url": "https://www.amazon.fr/dp/B0HV4QYDXH"
-                        },
-                        {
-                            "platform": "Draft2Digital",
-                            "lang": "FR",
-                            "url": "https://books2read.com/u/Agk10o"
-                        }
-                    ],
-                    "position": 3
                 }
             ],
             "i18n": {
