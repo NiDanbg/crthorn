@@ -1380,6 +1380,17 @@ const authorData = {
                             "creem_checkout_url": "https://www.creem.io/payment/prod_6EYYVBlRLNWEHaqgZ1ardx",
                             "synopsis": "synopsis/de/the-key.txt",
                             "excerpt": "books/de/the-key.md"
+                        },
+                        "nl": {
+                            "title": "De Sleutel",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "cover": "images/nl/DE_SLEUTEL-nl.webp",
+                            "published": "20.12.2026",
+                            "direct_sale_active": true,
+                            "price": "0",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5TQVw2XUdzWH3dDQ3ey1hs",
+                            "synopsis": "synopsis/nl/the-key.txt",
+                            "excerpt": "books/nl/the-key.md"
                         }
                     },
                     "links": [],
