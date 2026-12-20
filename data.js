@@ -45,26 +45,6 @@ const authorData = {
         {
             "i18n": {
                 "en": {
-                    "cover": "images/en/the-blood-of-yenisei.webp",
-                    "excerpt": "books/en/the-blood-of-yenisei.md",
-                    "genre": "Urban Fantasy",
-                    "published": "2023",
-                    "synopsis": "synopsis/en/the-blood-of-yenisei.txt",
-                    "title": "The Blood of Yenisei"
-                }
-            },
-            "id": "kravta-na-enisey",
-            "links": [
-                {
-                    "lang": "EN",
-                    "platform": "Draft2Digital",
-                    "url": "https://books2read.com/u/49qJ9Y"
-                }
-            ]
-        },
-        {
-            "i18n": {
-                "en": {
                     "cover": "images/en/love-2-0.webp",
                     "excerpt": "books/en/love-2-0.md",
                     "genre": "Romance",
@@ -135,464 +115,31 @@ const authorData = {
                     "url": "https://www.amazon.com/dp/B0FKGTG535"
                 }
             ]
+        },
+        {
+            "i18n": {
+                "en": {
+                    "cover": "images/en/the-blood-of-yenisei.webp",
+                    "excerpt": "books/en/the-blood-of-yenisei.md",
+                    "genre": "Urban Fantasy",
+                    "published": "19.11.2024",
+                    "synopsis": "synopsis/en/the-blood-of-yenisei.txt",
+                    "title": "The Blood of Yenisei"
+                }
+            },
+            "id": "kravta-na-enisey",
+            "links": [
+                {
+                    "lang": "EN",
+                    "platform": "Draft2Digital",
+                    "url": "https://books2read.com/u/49qJ9Y"
+                }
+            ]
         }
     ],
     "series": [
         {
             "books": [
-                {
-                    "i18n": {
-                        "de": {
-                            "cover": "images/de/boria-1.webp",
-                            "excerpt": "books/de/der-heiler-von-blackstone.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2023",
-                            "synopsis": "synopsis/de/der-heiler-von-blackstone.txt",
-                            "title": "Der Heiler von Blackstone"
-                        },
-                        "en": {
-                            "cover": "images/en/boria-1.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_1oKqFolP69v5ZLAIshsvrV",
-                            "direct_sale_active": true,
-                            "excerpt": "books/en/the-healer-of-blackstone.md",
-                            "genre": "Epic Fantasy",
-                            "price": "2.99",
-                            "published": "2023",
-                            "synopsis": "synopsis/en/the-healer-of-blackstone.txt",
-                            "title": "The Healer of Blackstone"
-                        },
-                        "es": {
-                            "cover": "images/es/boria-1.webp",
-                            "excerpt": "books/es/el-sanador-de-blackstone.md",
-                            "genre": "Fantasía Épica",
-                            "published": "2023",
-                            "synopsis": "synopsis/es/el-sanador-de-blackstone.txt",
-                            "title": "El Sanador de Blackstone"
-                        },
-                        "fr": {
-                            "cover": "images/fr/boria-1.webp",
-                            "excerpt": "books/fr/le-guerisseur-de-blackstone.md",
-                            "genre": "Fantasy Épique",
-                            "published": "2023",
-                            "synopsis": "synopsis/fr/le-guerisseur-de-blackstone.txt",
-                            "title": "Le Guérisseur de Blackstone"
-                        },
-                        "it": {
-                            "cover": "images/it/boria-1.webp",
-                            "excerpt": "books/it/il-guaritore-di-blackstone.md",
-                            "genre": "Fantasy Epico",
-                            "published": "2023",
-                            "synopsis": "synopsis/it/il-guaritore-di-blackstone.txt",
-                            "title": "Il Guaritore di Blackstone"
-                        },
-                        "nl": {
-                            "cover": "images/nl/boria-1.webp",
-                            "excerpt": "books/nl/de-genezer-van-blackstone.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2023",
-                            "synopsis": "synopsis/nl/de-genezer-van-blackstone.txt",
-                            "title": "De Genezer van Blackstone"
-                        },
-                        "pt": {
-                            "cover": "images/pt/boria-1.webp",
-                            "excerpt": "books/pt/o-curandeiro-de-blackstone.md",
-                            "genre": "Fantasia Épica",
-                            "published": "2023",
-                            "synopsis": "synopsis/pt/o-curandeiro-de-blackstone.txt",
-                            "title": "O Curandeiro de Blackstone"
-                        },
-                        "se": {
-                            "cover": "images/se/boria-1.webp",
-                            "excerpt": "books/se/lakaren-fran-blackstone.md",
-                            "genre": "Episk Fantasy",
-                            "published": "2023",
-                            "synopsis": "synopsis/se/lakaren-fran-blackstone.txt",
-                            "title": "Läkaren från Blackstone"
-                        }
-                    },
-                    "id": "lechitelyat-ot-blekstoun",
-                    "links": [
-                        {
-                            "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DSL4ZJ23"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/47yL2g"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DSTRYXNB"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/bMjX97"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DT6MZ2TH"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/bMjXa7"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DVZHVV84"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mYk6zV"
-                        },
-                        {
-                            "lang": "ES",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DVP9ZFPL"
-                        },
-                        {
-                            "lang": "ES",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mVEgNA"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DTP8TC7X"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mqd0Ge"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DV4KPXKW"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mvgn76"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DWFDR9P4"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mKkVK5"
-                        }
-                    ],
-                    "position": 1
-                },
-                {
-                    "i18n": {
-                        "de": {
-                            "cover": "images/de/boria-2.webp",
-                            "excerpt": "books/de/die-waechterin-von-briest.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/de/die-waechterin-von-briest.txt",
-                            "title": "Die Wächterin von Briest"
-                        },
-                        "en": {
-                            "cover": "images/en/boria-2.webp",
-                            "direct_sale_active": false,
-                            "excerpt": "books/en/the-guardian-of-briest.md",
-                            "genre": "Epic Fantasy",
-                            "price": "4.00",
-                            "published": "2024",
-                            "synopsis": "synopsis/en/the-guardian-of-briest.txt",
-                            "title": "The Guardian of Briest"
-                        },
-                        "es": {
-                            "cover": "images/es/The_Guardian_of_Briest_EL-ES.webp",
-                            "excerpt": "books/es/pazitelkata-na-briest.md",
-                            "genre": "Epic Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/es/pazitelkata-na-briest.txt",
-                            "title": "La Guardiana de Briest"
-                        },
-                        "fr": {
-                            "cover": "images/fr/boria-2.webp",
-                            "excerpt": "books/fr/la-gardienne-de-briest.md",
-                            "genre": "Fantasy Épique",
-                            "published": "2024",
-                            "synopsis": "synopsis/fr/la-gardienne-de-briest.txt",
-                            "title": "La Gardienne de Briest"
-                        },
-                        "it": {
-                            "cover": "images/it/boria-2.webp",
-                            "excerpt": "books/it/la-guardiana-di-briest.md",
-                            "genre": "Fantasy Epico",
-                            "published": "2024",
-                            "synopsis": "synopsis/it/la-guardiana-di-briest.txt",
-                            "title": "La Guardiana di Briest"
-                        },
-                        "nl": {
-                            "cover": "images/nl/boria-2.webp",
-                            "excerpt": "books/nl/de-bewaakster-van-briest.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/nl/de-bewaakster-van-briest.txt",
-                            "title": "De Bewaakster van Briest"
-                        },
-                        "pt": {
-                            "cover": "images/pt/boria-2.webp",
-                            "excerpt": "books/pt/a-guardia-de-briest.md",
-                            "genre": "Fantasia Épica",
-                            "published": "2024",
-                            "synopsis": "synopsis/pt/a-guardia-de-briest.txt",
-                            "title": "A Guardiã de Briest"
-                        },
-                        "se": {
-                            "cover": "images/se/boria-2.webp",
-                            "excerpt": "books/se/vaktaren-av-briest.md",
-                            "genre": "Episk Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/se/vaktaren-av-briest.txt",
-                            "title": "Väktaren av Briest"
-                        }
-                    },
-                    "id": "pazitelkata-na-briest",
-                    "links": [
-                        {
-                            "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DSLDJ5PF"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/bWaWjG"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DSV469C2"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/boRDw0"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DT9PMY24"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3JdXJg"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DVZPBR7M"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3RkLyx"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DTPFX93T"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/boRDW0"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DTZ4NJ7Q"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3L7YpM"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DWFNLPVF"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mdRqLW"
-                        },
-                        {
-                            "lang": "ES",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.es/dp/B0G2S9VZ6S"
-                        }
-                    ],
-                    "position": 2
-                },
-                {
-                    "i18n": {
-                        "de": {
-                            "cover": "images/de/boria-3.webp",
-                            "excerpt": "books/de/zwei-welten.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/de/zwei-welten.txt",
-                            "title": "Zwei Welten"
-                        },
-                        "en": {
-                            "cover": "images/en/boria-3.webp",
-                            "direct_sale_active": false,
-                            "excerpt": "books/en/two-worlds.md",
-                            "genre": "Epic Fantasy",
-                            "price": "4.50",
-                            "published": "2024",
-                            "synopsis": "synopsis/en/two-worlds.txt",
-                            "title": "Two Worlds"
-                        },
-                        "es": {
-                            "cover": "images/es/Dos_mundos-_el-ES.webp",
-                            "excerpt": "books/es/dva-svyata.md",
-                            "genre": "Epic Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/es/dva-svyata.txt",
-                            "title": "Dos Mundos"
-                        },
-                        "fr": {
-                            "cover": "images/fr/boria-3.webp",
-                            "excerpt": "books/fr/deux-mondes.md",
-                            "genre": "Fantasy Épique",
-                            "published": "2024",
-                            "synopsis": "synopsis/fr/deux-mondes.txt",
-                            "title": "Deux Mondes"
-                        },
-                        "it": {
-                            "cover": "images/it/boria-3.webp",
-                            "excerpt": "books/it/due-mondi.md",
-                            "genre": "Fantasy Epico",
-                            "published": "2024",
-                            "synopsis": "synopsis/it/due-mondi.txt",
-                            "title": "Due Mondi"
-                        },
-                        "nl": {
-                            "cover": "images/nl/boria-3.webp",
-                            "excerpt": "books/nl/twee-werelden.md",
-                            "genre": "Epische Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/nl/twee-werelden.txt",
-                            "title": "Twee Werelden"
-                        },
-                        "pt": {
-                            "cover": "images/pt/boria-3.webp",
-                            "excerpt": "books/pt/dois-mundos.md",
-                            "genre": "Fantasia Épica",
-                            "published": "2024",
-                            "synopsis": "synopsis/pt/dois-mundos.txt",
-                            "title": "Dois Mundos"
-                        },
-                        "se": {
-                            "cover": "images/se/boria-3.webp",
-                            "excerpt": "books/se/tva-varldar.md",
-                            "genre": "Episk Fantasy",
-                            "published": "2024",
-                            "synopsis": "synopsis/se/tva-varldar.txt",
-                            "title": "Två Världar"
-                        }
-                    },
-                    "id": "dva-svyata",
-                    "links": [
-                        {
-                            "lang": "EN",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DSR63R9B"
-                        },
-                        {
-                            "lang": "EN",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/m2DpL1"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DT11SLLJ"
-                        },
-                        {
-                            "lang": "DE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3G0PXL"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DTDGVKK9"
-                        },
-                        {
-                            "lang": "IT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mVEnkM"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DW48943J"
-                        },
-                        {
-                            "lang": "FR",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/4N0okY"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DTSV83XD"
-                        },
-                        {
-                            "lang": "NL",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mVEl0r"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0DV5HGMYL"
-                        },
-                        {
-                            "lang": "PT",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/mBWEdv"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.com/dp/B0FB98GQ1C"
-                        },
-                        {
-                            "lang": "SE",
-                            "platform": "Draft2Digital",
-                            "url": "https://books2read.com/u/3nj2XR"
-                        },
-                        {
-                            "lang": "ES",
-                            "platform": "Amazon",
-                            "url": "https://www.amazon.es/dp/B0G2SCMPPM"
-                        }
-                    ],
-                    "position": 3
-                },
                 {
                     "i18n": {
                         "de": {
@@ -741,6 +288,459 @@ const authorData = {
                         }
                     ],
                     "position": 4
+                },
+                {
+                    "i18n": {
+                        "de": {
+                            "cover": "images/de/boria-1.webp",
+                            "excerpt": "books/de/der-heiler-von-blackstone.md",
+                            "genre": "Epische Fantasy",
+                            "published": "23.02.2025",
+                            "synopsis": "synopsis/de/der-heiler-von-blackstone.txt",
+                            "title": "Der Heiler von Blackstone"
+                        },
+                        "en": {
+                            "cover": "images/en/boria-1.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_1oKqFolP69v5ZLAIshsvrV",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/the-healer-of-blackstone.md",
+                            "genre": "Epic Fantasy",
+                            "price": "2.99",
+                            "published": "04.02.2025",
+                            "synopsis": "synopsis/en/the-healer-of-blackstone.txt",
+                            "title": "The Healer of Blackstone"
+                        },
+                        "es": {
+                            "cover": "images/es/boria-1.webp",
+                            "excerpt": "books/es/el-sanador-de-blackstone.md",
+                            "genre": "Fantasía Épica",
+                            "published": "24.11.2025",
+                            "synopsis": "synopsis/es/el-sanador-de-blackstone.txt",
+                            "title": "El Sanador de Blackstone"
+                        },
+                        "fr": {
+                            "cover": "images/fr/boria-1.webp",
+                            "excerpt": "books/fr/le-guerisseur-de-blackstone.md",
+                            "genre": "Fantasy Épique",
+                            "published": "07.02.2025",
+                            "synopsis": "synopsis/fr/le-guerisseur-de-blackstone.txt",
+                            "title": "Le Guérisseur de Blackstone"
+                        },
+                        "it": {
+                            "cover": "images/it/boria-1.webp",
+                            "excerpt": "books/it/il-guaritore-di-blackstone.md",
+                            "genre": "Fantasy Epico",
+                            "published": "07.02.2025",
+                            "synopsis": "synopsis/it/il-guaritore-di-blackstone.txt",
+                            "title": "Il Guaritore di Blackstone"
+                        },
+                        "nl": {
+                            "cover": "images/nl/boria-1.webp",
+                            "excerpt": "books/nl/de-genezer-van-blackstone.md",
+                            "genre": "Epische Fantasy",
+                            "published": "25.11.2025",
+                            "synopsis": "synopsis/nl/de-genezer-van-blackstone.txt",
+                            "title": "De Genezer van Blackstone"
+                        },
+                        "pt": {
+                            "cover": "images/pt/boria-1.webp",
+                            "excerpt": "books/pt/o-curandeiro-de-blackstone.md",
+                            "genre": "Fantasia Épica",
+                            "published": "25.11.2025",
+                            "synopsis": "synopsis/pt/o-curandeiro-de-blackstone.txt",
+                            "title": "O Curandeiro de Blackstone"
+                        },
+                        "se": {
+                            "cover": "images/se/boria-1.webp",
+                            "excerpt": "books/se/lakaren-fran-blackstone.md",
+                            "genre": "Episk Fantasy",
+                            "published": "24.10.2025",
+                            "synopsis": "synopsis/se/lakaren-fran-blackstone.txt",
+                            "title": "Läkaren från Blackstone"
+                        }
+                    },
+                    "id": "lechitelyat-ot-blekstoun",
+                    "links": [
+                        {
+                            "lang": "EN",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DSL4ZJ23"
+                        },
+                        {
+                            "lang": "EN",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/47yL2g"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DSTRYXNB"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/bMjX97"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DT6MZ2TH"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/bMjXa7"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DVZHVV84"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mYk6zV"
+                        },
+                        {
+                            "lang": "ES",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DVP9ZFPL"
+                        },
+                        {
+                            "lang": "ES",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mVEgNA"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DTP8TC7X"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mqd0Ge"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DV4KPXKW"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mvgn76"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DWFDR9P4"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mKkVK5"
+                        }
+                    ],
+                    "position": 1
+                },
+                {
+                    "i18n": {
+                        "de": {
+                            "cover": "images/de/boria-2.webp",
+                            "excerpt": "books/de/die-waechterin-von-briest.md",
+                            "genre": "Epische Fantasy",
+                            "published": "13.12.2025",
+                            "synopsis": "synopsis/de/die-waechterin-von-briest.txt",
+                            "title": "Die Wächterin von Briest"
+                        },
+                        "en": {
+                            "cover": "images/en/boria-2.webp",
+                            "direct_sale_active": false,
+                            "excerpt": "books/en/the-guardian-of-briest.md",
+                            "genre": "Epic Fantasy",
+                            "price": "4.00",
+                            "published": "11.04.2025",
+                            "synopsis": "synopsis/en/the-guardian-of-briest.txt",
+                            "title": "The Guardian of Briest"
+                        },
+                        "es": {
+                            "cover": "images/es/The_Guardian_of_Briest_EL-ES.webp",
+                            "excerpt": "books/es/pazitelkata-na-briest.md",
+                            "genre": "Epic Fantasy",
+                            "published": "18.11.2025",
+                            "synopsis": "synopsis/es/pazitelkata-na-briest.txt",
+                            "title": "La Guardiana de Briest"
+                        },
+                        "fr": {
+                            "cover": "images/fr/boria-2.webp",
+                            "excerpt": "books/fr/la-gardienne-de-briest.md",
+                            "genre": "Fantasy Épique",
+                            "published": "04.02.2025",
+                            "synopsis": "synopsis/fr/la-gardienne-de-briest.txt",
+                            "title": "La Gardienne de Briest"
+                        },
+                        "it": {
+                            "cover": "images/it/boria-2.webp",
+                            "excerpt": "books/it/la-guardiana-di-briest.md",
+                            "genre": "Fantasy Epico",
+                            "published": "25.12.2025",
+                            "synopsis": "synopsis/it/la-guardiana-di-briest.txt",
+                            "title": "La Guardiana di Briest"
+                        },
+                        "nl": {
+                            "cover": "images/nl/boria-2.webp",
+                            "excerpt": "books/nl/de-bewaakster-van-briest.md",
+                            "genre": "Epische Fantasy",
+                            "published": "13.12.2025",
+                            "synopsis": "synopsis/nl/de-bewaakster-van-briest.txt",
+                            "title": "De Bewaakster van Briest"
+                        },
+                        "pt": {
+                            "cover": "images/pt/boria-2.webp",
+                            "excerpt": "books/pt/a-guardia-de-briest.md",
+                            "genre": "Fantasia Épica",
+                            "published": "02.02.2026",
+                            "synopsis": "synopsis/pt/a-guardia-de-briest.txt",
+                            "title": "A Guardiã de Briest"
+                        },
+                        "se": {
+                            "cover": "images/se/boria-2.webp",
+                            "excerpt": "books/se/vaktaren-av-briest.md",
+                            "genre": "Episk Fantasy",
+                            "published": "07.02.2025",
+                            "synopsis": "synopsis/se/vaktaren-av-briest.txt",
+                            "title": "Väktaren av Briest"
+                        }
+                    },
+                    "id": "pazitelkata-na-briest",
+                    "links": [
+                        {
+                            "lang": "EN",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DSLDJ5PF"
+                        },
+                        {
+                            "lang": "EN",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/bWaWjG"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DSV469C2"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/boRDw0"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DT9PMY24"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3JdXJg"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DVZPBR7M"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3RkLyx"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DTPFX93T"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/boRDW0"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DTZ4NJ7Q"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3L7YpM"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DWFNLPVF"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mdRqLW"
+                        },
+                        {
+                            "lang": "ES",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.es/dp/B0G2S9VZ6S"
+                        }
+                    ],
+                    "position": 2
+                },
+                {
+                    "i18n": {
+                        "de": {
+                            "cover": "images/de/boria-3.webp",
+                            "excerpt": "books/de/zwei-welten.md",
+                            "genre": "Epische Fantasy",
+                            "published": "18.12.2025",
+                            "synopsis": "synopsis/de/zwei-welten.txt",
+                            "title": "Zwei Welten"
+                        },
+                        "en": {
+                            "cover": "images/en/boria-3.webp",
+                            "direct_sale_active": false,
+                            "excerpt": "books/en/two-worlds.md",
+                            "genre": "Epic Fantasy",
+                            "price": "4.50",
+                            "published": "18.02.2025",
+                            "synopsis": "synopsis/en/two-worlds.txt",
+                            "title": "Two Worlds"
+                        },
+                        "es": {
+                            "cover": "images/es/Dos_mundos-_el-ES.webp",
+                            "excerpt": "books/es/dva-svyata.md",
+                            "genre": "Epic Fantasy",
+                            "published": "18.02.2026",
+                            "synopsis": "synopsis/es/dva-svyata.txt",
+                            "title": "Dos Mundos"
+                        },
+                        "fr": {
+                            "cover": "images/fr/boria-3.webp",
+                            "excerpt": "books/fr/deux-mondes.md",
+                            "genre": "Fantasy Épique",
+                            "published": "18.02.2025",
+                            "synopsis": "synopsis/fr/deux-mondes.txt",
+                            "title": "Deux Mondes"
+                        },
+                        "it": {
+                            "cover": "images/it/boria-3.webp",
+                            "excerpt": "books/it/due-mondi.md",
+                            "genre": "Fantasy Epico",
+                            "published": "18.02.2025",
+                            "synopsis": "synopsis/it/due-mondi.txt",
+                            "title": "Due Mondi"
+                        },
+                        "nl": {
+                            "cover": "images/nl/boria-3.webp",
+                            "excerpt": "books/nl/twee-werelden.md",
+                            "genre": "Epische Fantasy",
+                            "published": "20.02.2026",
+                            "synopsis": "synopsis/nl/twee-werelden.txt",
+                            "title": "Twee Werelden"
+                        },
+                        "pt": {
+                            "cover": "images/pt/boria-3.webp",
+                            "excerpt": "books/pt/dois-mundos.md",
+                            "genre": "Fantasia Épica",
+                            "published": "10.03.2026",
+                            "synopsis": "synopsis/pt/dois-mundos.txt",
+                            "title": "Dois Mundos"
+                        },
+                        "se": {
+                            "cover": "images/se/boria-3.webp",
+                            "excerpt": "books/se/tva-varldar.md",
+                            "genre": "Episk Fantasy",
+                            "published": "18.02.2026",
+                            "synopsis": "synopsis/se/tva-varldar.txt",
+                            "title": "Två Världar"
+                        }
+                    },
+                    "id": "dva-svyata",
+                    "links": [
+                        {
+                            "lang": "EN",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DSR63R9B"
+                        },
+                        {
+                            "lang": "EN",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/m2DpL1"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DT11SLLJ"
+                        },
+                        {
+                            "lang": "DE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3G0PXL"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DTDGVKK9"
+                        },
+                        {
+                            "lang": "IT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mVEnkM"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DW48943J"
+                        },
+                        {
+                            "lang": "FR",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/4N0okY"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DTSV83XD"
+                        },
+                        {
+                            "lang": "NL",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mVEl0r"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0DV5HGMYL"
+                        },
+                        {
+                            "lang": "PT",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/mBWEdv"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.com/dp/B0FB98GQ1C"
+                        },
+                        {
+                            "lang": "SE",
+                            "platform": "Draft2Digital",
+                            "url": "https://books2read.com/u/3nj2XR"
+                        },
+                        {
+                            "lang": "ES",
+                            "platform": "Amazon",
+                            "url": "https://www.amazon.es/dp/B0G2SCMPPM"
+                        }
+                    ],
+                    "position": 3
                 }
             ],
             "i18n": {
@@ -1344,6 +1344,46 @@ const authorData = {
                         }
                     ],
                     "position": 5
+                },
+                {
+                    "id": "the-key",
+                    "i18n": {
+                        "bg": {
+                            "title": "Ключът",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "cover": "images/bg/The_key-bg.webp",
+                            "published": "20.12.2026",
+                            "direct_sale_active": true,
+                            "price": "0",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_7SPhrmyEmClNECSKdXW0vh",
+                            "synopsis": "synopsis/bg/the-key.txt",
+                            "excerpt": "books/bg/the-key.md"
+                        },
+                        "en": {
+                            "title": "The Key",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "cover": "images/en/The_key-EN.webp",
+                            "published": "20.12.2026",
+                            "direct_sale_active": true,
+                            "price": "0",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_2fQQEz7teTEeC6FQU6iV9e",
+                            "synopsis": "synopsis/en/the-key.txt",
+                            "excerpt": "books/en/the-key.md"
+                        },
+                        "de": {
+                            "title": "Der Schlüssel",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "cover": "images/de/DER_SCHLUSSEL-DE.webp",
+                            "published": "20.12.2026",
+                            "direct_sale_active": true,
+                            "price": "0",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6EYYVBlRLNWEHaqgZ1ardx",
+                            "synopsis": "synopsis/de/the-key.txt",
+                            "excerpt": "books/de/the-key.md"
+                        }
+                    },
+                    "links": [],
+                    "kind": "prequel"
                 }
             ],
             "i18n": {
@@ -1726,117 +1766,117 @@ const authorData = {
                     "position": 2
                 },
                 {
-                    "id": "klyuchat-na-zlatoto",
                     "i18n": {
                         "bg": {
-                            "title": "Ключът на златото",
-                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
                             "cover": "images/bg/The-Key-of-Gold-bg.webp",
-                            "published": "2026",
-                            "direct_sale_active": true,
-                            "price": "3.90",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_5nPuYE7YNhFvmyigHSj6os",
-                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/bg/klyuchat-na-zlatoto.md"
-                        },
-                        "en": {
-                            "title": "The Key of Gold",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
-                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
-                            "published": "16.11.2026",
                             "direct_sale_active": true,
-                            "price": "4.00",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
-                            "synopsis": "synopsis/en/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/en/klyuchat-na-zlatoto.md"
+                            "excerpt": "books/bg/klyuchat-na-zlatoto.md",
+                            "genre": "Dark Fantasy, Epic, Mythic fantasy, Military",
+                            "price": "3.90",
+                            "published": "2026",
+                            "synopsis": "synopsis/bg/klyuchat-na-zlatoto.txt",
+                            "title": "Ключът на златото"
                         },
                         "de": {
-                            "title": "Der Schlüssel des Goldes",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "cover": "images/de/Der_Schlussel_des_Goldes-DE.webp",
-                            "published": "22.11.2026",
-                            "direct_sale_active": true,
-                            "price": "3.90",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_3hATwuNXACbzpVHxj8Aj1l",
+                            "direct_sale_active": true,
+                            "excerpt": "books/de/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "3.90",
+                            "published": "22.11.2026",
                             "synopsis": "synopsis/de/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/de/klyuchat-na-zlatoto.md"
+                            "title": "Der Schlüssel des Goldes"
+                        },
+                        "en": {
+                            "cover": "images/en/THE_KEY_OF_GOLD-EN.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6PLnlENANJIhS1ymuFeyMG",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "4.00",
+                            "published": "16.11.2026",
+                            "synopsis": "synopsis/en/klyuchat-na-zlatoto.txt",
+                            "title": "The Key of Gold"
                         },
                         "fr": {
-                            "title": "La Clé de l'Or",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "cover": "images/fr/LA_CLE_DE_LOR-FR.webp",
+                            "excerpt": "books/fr/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "published": "06.12.2026",
                             "synopsis": "synopsis/fr/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/fr/klyuchat-na-zlatoto.md"
+                            "title": "La Clé de l'Or"
                         },
                         "it": {
-                            "title": "La Chiave dell'Oro",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "cover": "images/it/LA_CHIAVE_DELLORO-it.webp",
+                            "excerpt": "books/it/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "published": "11.12.2026",
                             "synopsis": "synopsis/it/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/it/klyuchat-na-zlatoto.md"
+                            "title": "La Chiave dell'Oro"
                         },
                         "nl": {
-                            "title": "De Sleutel van het Goud",
-                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
                             "cover": "images/nl/DE_SLEUTEL_VAN_HET_GOUD-NL.webp",
-                            "direct_sale_active": true,
-                            "price": "4.00",
                             "creem_checkout_url": "https://www.creem.io/payment/prod_5wq4Z7oPbXU1WtccIpUFQ3",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/klyuchat-na-zlatoto.md",
+                            "genre": "Fantasy, Mythic fantasy, Dark Fantasy",
+                            "price": "4.00",
                             "synopsis": "synopsis/nl/klyuchat-na-zlatoto.txt",
-                            "excerpt": "books/nl/klyuchat-na-zlatoto.md"
+                            "title": "De Sleutel van het Goud"
                         }
                     },
+                    "id": "klyuchat-na-zlatoto",
                     "links": [
                         {
-                            "platform": "Draft2Digital",
                             "lang": "BG",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/38B8qL"
                         },
                         {
-                            "platform": "Draft2Digital",
                             "lang": "EN",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/V7jBW2"
                         },
                         {
-                            "platform": "Draft2Digital",
                             "lang": "DE",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/EWAo5e"
                         },
                         {
-                            "platform": "Amazon",
                             "lang": "EN",
+                            "platform": "Amazon",
                             "url": "https://www.amazon.com/dp/B0HRVG98WX"
                         },
                         {
-                            "platform": "Amazon",
                             "lang": "DE",
+                            "platform": "Amazon",
                             "url": "https://www.amazon.de/dp/B0HSKHGW8H"
                         },
                         {
-                            "platform": "Draft2Digital",
                             "lang": "NL",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/LraVZJ"
                         },
                         {
-                            "platform": "Amazon",
                             "lang": "NL",
+                            "platform": "Amazon",
                             "url": "https://www.amazon.nl/dp/B0HLCNMM2Y"
                         },
                         {
-                            "platform": "Amazon",
                             "lang": "FR",
+                            "platform": "Amazon",
                             "url": "https://www.amazon.fr/dp/B0HV4QYDXH"
                         },
                         {
-                            "platform": "Draft2Digital",
                             "lang": "FR",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/Agk10o"
                         },
                         {
-                            "platform": "Draft2Digital",
                             "lang": "IT",
+                            "platform": "Draft2Digital",
                             "url": "https://books2read.com/u/XgB5Q5"
                         }
                     ],
