@@ -1269,132 +1269,153 @@ const authorData = {
                 {
                     "i18n": {
                         "bg": {
-                            "cover": "images/bg/-bg.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_5QWgOE3CGgLisPA6kN4o5B",
+                            "cover": "images/bg/The_key-bg.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_7SPhrmyEmClNECSKdXW0vh",
                             "direct_sale_active": true,
-                            "excerpt": "books/bg/frontier-black.md",
+                            "excerpt": "books/bg/the-key.md",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "price": "0",
+                            "published": "20.12.2026",
+                            "synopsis": "synopsis/bg/the-key.txt",
+                            "title": "Ключът"
+                        },
+                        "de": {
+                            "cover": "images/de/DER_SCHLUSSEL-DE.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6EYYVBlRLNWEHaqgZ1ardx",
+                            "direct_sale_active": true,
+                            "excerpt": "books/de/the-key.md",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "price": "0",
+                            "published": "20.12.2026",
+                            "synopsis": "synopsis/de/the-key.txt",
+                            "title": "Der Schlüssel"
+                        },
+                        "en": {
+                            "cover": "images/en/The_key-EN.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_2fQQEz7teTEeC6FQU6iV9e",
+                            "direct_sale_active": true,
+                            "excerpt": "books/en/the-key.md",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "price": "0",
+                            "published": "20.12.2026",
+                            "synopsis": "synopsis/en/the-key.txt",
+                            "title": "The Key"
+                        },
+                        "nl": {
+                            "cover": "images/nl/DE_SLEUTEL-nl.webp",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5TQVw2XUdzWH3dDQ3ey1hs",
+                            "direct_sale_active": true,
+                            "excerpt": "books/nl/the-key.md",
+                            "genre": "Space Opera, Military Science Fiction",
+                            "price": "0",
+                            "published": "20.12.2026",
+                            "synopsis": "synopsis/nl/the-key.txt",
+                            "title": "De Sleutel"
+                        }
+                    },
+                    "id": "the-key",
+                    "kind": "prequel",
+                    "links": []
+                },
+                {
+                    "id": "frontier-black",
+                    "i18n": {
+                        "bg": {
+                            "title": "Погранично черно",
                             "genre": "Science Fiction, military sci-fi, Space opera",
+                            "cover": "images/bg/-bg.webp",
+                            "published": "2026",
                             "leadMagnet": {
-                                "bannerText": "ВЗЕМЕТЕ СВОЯТА БЕЗПЛАТНА НОВЕЛА - ПРЕДИСТОРИЯ СЕГА!\nИскате ли да се потопите по-дълбоко във вселената на Кръв и звезден прах? \nКато специален подарък за моите читатели, подготвих \"КЛЮЧЪТ\" – ексклузивна новела предистория, която разкрива как е започнало всичко преди 20 000 години. Тази история не можете да намерите по магазините, но можете да я изтеглите тук НАПЪЛНО БЕЗПЛАТНО и още сега.\n👉 Натиснете бутона по-долу и ще ви изпратим на е-майла линк за изтегляне на безплатната новела предговор!",
                                 "enabled": true,
+                                "bannerText": "ВЗЕМЕТЕ СВОЯТА БЕЗПЛАТНА НОВЕЛА - ПРЕДИСТОРИЯ СЕГА!\nИскате ли да се потопите по-дълбоко във вселената на Кръв и звезден прах? \nКато специален подарък за моите читатели, подготвих \"КЛЮЧЪТ\" – ексклузивна новела предистория, която разкрива как е започнало всичко преди 20 000 години. Тази история не можете да намерите по магазините, но можете да я изтеглите тук НАПЪЛНО БЕЗПЛАТНО и още сега.\n👉 Натиснете бутона по-долу и ще ви изпратим на е-майла линк за изтегляне на безплатната новела предговор!",
                                 "image": "",
                                 "senderFormId": "eVOLo9"
                             },
-                            "price": "4.20",
-                            "published": "2026",
-                            "synopsis": "synopsis/bg/frontier-black.txt",
-                            "title": "Погранично черно"
-                        },
-                        "de": {
-                            "cover": "images/de/GRENZSCHWARZ-DE.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_2tbgmaK82s82wKnOgg6Ah6",
                             "direct_sale_active": true,
-                            "excerpt": "books/de/frontier-black.md",
-                            "genre": "Science Fiction, military sci-fi, Space opera",
-                            "leadMagnet": {
-                                "bannerText": "HOL DIR JETZT DEINE KOSTENLOSE PREQUEL-NOVELLE!\nMöchtest du noch tiefer in das Universum von Blut und Sternenstaub eintauchen?\nAls besonderes Geschenk für meine Leser habe ich „DER SCHLÜSSEL“ vorbereitet – eine exklusive Prequel-Novelle, die enthüllt, wie vor 20.000 Jahren alles begann. Diese Geschichte findest du in keinem Shop, aber du kannst sie genau hier VÖLLIG KOSTENLOS und sofort herunterladen.\n👉 Klicke auf den Button unten und wir senden dir per E-Mail einen Download-Link für die kostenlose Vorgeschichte!",
-                                "enabled": true,
-                                "image": "",
-                                "senderFormId": "azpLkY"
-                            },
-                            "price": "4.2",
-                            "published": "2026",
-                            "synopsis": "synopsis/de/frontier-black.txt",
-                            "title": "Grenzschwarz"
+                            "price": "4.20",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_5QWgOE3CGgLisPA6kN4o5B",
+                            "synopsis": "synopsis/bg/frontier-black.txt",
+                            "excerpt": "books/bg/frontier-black.md"
                         },
                         "en": {
-                            "cover": "images/en/Frontier-Black-EN.webp",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6x9gELntPEDoIyKUQHKW76",
-                            "direct_sale_active": true,
-                            "excerpt": "books/en/frontier-black.md",
+                            "title": "Frontier Black",
                             "genre": "Science Fiction, military sci-fi, Space opera",
+                            "cover": "images/en/Frontier-Black-EN.webp",
+                            "published": "2026",
                             "leadMagnet": {
-                                "bannerText": "GET YOUR FREE PREQUEL NOVELLA NOW!\nWant to dive deeper into the Blood and Stardust universe?\nAs a special gift for my readers, I've put together \"THE KEY\"—an exclusive prequel novella that reveals how it all began 20,000 years ago. You won't find this story in stores, but you can download it right here, COMPLETELY FREE, right now.\n👉 Click the button below and we'll email you a download link for your free prequel novella!",
                                 "enabled": true,
+                                "bannerText": "GET YOUR FREE PREQUEL NOVELLA NOW!\nWant to dive deeper into the Blood and Stardust universe?\nAs a special gift for my readers, I've put together \"THE KEY\"—an exclusive prequel novella that reveals how it all began 20,000 years ago. You won't find this story in stores, but you can download it right here, COMPLETELY FREE, right now.\n👉 Click the button below and we'll email you a download link for your free prequel novella!",
                                 "image": "",
                                 "senderFormId": "b68PGQ"
                             },
+                            "direct_sale_active": true,
                             "price": "4.2",
-                            "published": "2026",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6x9gELntPEDoIyKUQHKW76",
                             "synopsis": "synopsis/en/frontier-black.txt",
-                            "title": "Frontier Black"
+                            "excerpt": "books/en/frontier-black.md"
+                        },
+                        "de": {
+                            "title": "Grenzschwarz",
+                            "genre": "Science Fiction, military sci-fi, Space opera",
+                            "cover": "images/de/GRENZSCHWARZ-DE.webp",
+                            "published": "2026",
+                            "leadMagnet": {
+                                "enabled": true,
+                                "bannerText": "HOL DIR JETZT DEINE KOSTENLOSE PREQUEL-NOVELLE!\nMöchtest du noch tiefer in das Universum von Blut und Sternenstaub eintauchen?\nAls besonderes Geschenk für meine Leser habe ich „DER SCHLÜSSEL“ vorbereitet – eine exklusive Prequel-Novelle, die enthüllt, wie vor 20.000 Jahren alles begann. Diese Geschichte findest du in keinem Shop, aber du kannst sie genau hier VÖLLIG KOSTENLOS und sofort herunterladen.\n👉 Klicke auf den Button unten und wir senden dir per E-Mail einen Download-Link für die kostenlose Vorgeschichte!",
+                                "image": "",
+                                "senderFormId": "azpLkY"
+                            },
+                            "direct_sale_active": true,
+                            "price": "4.2",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_2tbgmaK82s82wKnOgg6Ah6",
+                            "synopsis": "synopsis/de/frontier-black.txt",
+                            "excerpt": "books/de/frontier-black.md"
+                        },
+                        "nl": {
+                            "title": "Grenszwart",
+                            "genre": "Science Fiction, military sci-fi, Space opera",
+                            "cover": "images/nl/GRENSZWART-NL.webp",
+                            "published": "21.12.2026",
+                            "direct_sale_active": true,
+                            "price": "4.20",
+                            "creem_checkout_url": "https://www.creem.io/payment/prod_6NkEJe1HDkj0kE08MyuGQI",
+                            "synopsis": "synopsis/nl/frontier-black.txt",
+                            "excerpt": "books/nl/frontier-black.md"
                         }
                     },
-                    "id": "frontier-black",
                     "links": [
                         {
-                            "lang": "BG",
                             "platform": "Draft2Digital",
+                            "lang": "BG",
                             "url": "https://books2read.com/u/mgVvvX"
                         },
                         {
-                            "lang": "EN",
                             "platform": "Draft2Digital",
+                            "lang": "EN",
                             "url": "https://books2read.com/u/3JNv9K"
                         },
                         {
-                            "lang": "DE",
                             "platform": "Draft2Digital",
+                            "lang": "DE",
                             "url": "https://books2read.com/u/bOQ8vQ"
                         },
                         {
-                            "lang": "EN",
                             "platform": "Amazon",
+                            "lang": "EN",
                             "url": "https://www.amazon.com/dp/B0HPKVJGS7"
+                        },
+                        {
+                            "platform": "Draft2Digital",
+                            "lang": "NL",
+                            "url": "https://books2read.com/u/8DkX2w"
+                        },
+                        {
+                            "platform": "Amazon",
+                            "lang": "DE",
+                            "url": "https://www.amazon.de/dp/B0HQ5MS9WG"
                         }
                     ],
                     "position": 5
-                },
-                {
-                    "id": "the-key",
-                    "i18n": {
-                        "bg": {
-                            "title": "Ключът",
-                            "genre": "Space Opera, Military Science Fiction",
-                            "cover": "images/bg/The_key-bg.webp",
-                            "published": "20.12.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_7SPhrmyEmClNECSKdXW0vh",
-                            "synopsis": "synopsis/bg/the-key.txt",
-                            "excerpt": "books/bg/the-key.md"
-                        },
-                        "en": {
-                            "title": "The Key",
-                            "genre": "Space Opera, Military Science Fiction",
-                            "cover": "images/en/The_key-EN.webp",
-                            "published": "20.12.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_2fQQEz7teTEeC6FQU6iV9e",
-                            "synopsis": "synopsis/en/the-key.txt",
-                            "excerpt": "books/en/the-key.md"
-                        },
-                        "de": {
-                            "title": "Der Schlüssel",
-                            "genre": "Space Opera, Military Science Fiction",
-                            "cover": "images/de/DER_SCHLUSSEL-DE.webp",
-                            "published": "20.12.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_6EYYVBlRLNWEHaqgZ1ardx",
-                            "synopsis": "synopsis/de/the-key.txt",
-                            "excerpt": "books/de/the-key.md"
-                        },
-                        "nl": {
-                            "title": "De Sleutel",
-                            "genre": "Space Opera, Military Science Fiction",
-                            "cover": "images/nl/DE_SLEUTEL-nl.webp",
-                            "published": "20.12.2026",
-                            "direct_sale_active": true,
-                            "price": "0",
-                            "creem_checkout_url": "https://www.creem.io/payment/prod_5TQVw2XUdzWH3dDQ3ey1hs",
-                            "synopsis": "synopsis/nl/the-key.txt",
-                            "excerpt": "books/nl/the-key.md"
-                        }
-                    },
-                    "links": [],
-                    "kind": "prequel"
                 }
             ],
             "i18n": {
